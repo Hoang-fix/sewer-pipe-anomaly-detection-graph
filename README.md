@@ -34,8 +34,8 @@ Từ nguồn dữ liệu công khai **Sewer-ML**, dự án xây dựng bộ dữ
 ## Yêu cầu hệ thống
 Để chạy được dự án trên máy cá nhân, bạn cần cài đặt:
 1. **Python 3.11.x** (khuyến nghị tạo môi trường ảo `.venv`).
-2. **GPU NVIDIA hỗ trợ CUDA 11.8** (tối thiểu 4 GB VRAM, ví dụ GTX 1650) để suy diễn nhanh; hệ thống vẫn hỗ trợ chạy trên **CPU**.
-3. **Trọng số mô hình (`.pt`, `.pth`):** Do vượt giới hạn dung lượng 100 MB của GitHub, 5 tệp trọng số đã huấn luyện được đính kèm tại mục **[GitHub Releases (v1.0)](LINK_RELEASES_CUA_EM)** *(hoặc Google Drive)*.
+2. **GPU NVIDIA hỗ trợ CUDA 11.8** để suy diễn nhanh; hệ thống vẫn hỗ trợ chạy trên **CPU**.
+3. **Trọng số mô hình (`.pt`, `.pth`):** Do vượt giới hạn dung lượng 100 MB của GitHub, 5 tệp trọng số đã huấn luyện được đính kèm tại mục **[GitHub Releases (v1.0)](https://github.com/Hoang-fix/sewer-pipe-anomaly-detection-graph/releases/tag/v1.0)** *(hoặc Google Drive)*.
 
 ---
 
