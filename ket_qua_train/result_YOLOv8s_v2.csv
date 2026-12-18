@@ -1,0 +1,2 @@
+﻿Model,Best_Epoch,Val_Precision (%),Val_Recall (%),Val_mAP50 (%),Val_mAP50-95 (%)
+YOLOv8s_v2,42,40.3,40.96,35.76,15.87

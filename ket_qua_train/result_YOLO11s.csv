@@ -1,0 +1,2 @@
+﻿Model,Best_Epoch,Val_Precision (%),Val_Recall (%),Val_mAP50 (%),Val_mAP50-95 (%)
+YOLO11s,85,42.71,43.74,39.75,17.25

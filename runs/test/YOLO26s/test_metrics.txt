@@ -1,0 +1,11 @@
+============================================================
+KẾT QUẢ ĐÁNH GIÁ TRÊN TẬP TEST - YOLO26s
+============================================================
+Model path : D:\NL Ngành Khoa Học Máy Tính\Sewer_ML\runs\detect\YOLO26s\weights\best.pt
+Dataset    : D:\NL Ngành Khoa Học Máy Tính\Sewer_ML\yolov8_nang_cap\data.yaml
+Image size : 640
+Precision  : 43.57%
+Recall     : 35.40%
+mAP@50     : 33.81%
+mAP@50-95  : 13.89%
+Inference  : 22.65 ms/ảnh

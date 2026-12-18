@@ -1,0 +1,13 @@
+ultralytics>=8.4.0
+rfdetr
+supervision
+opencv-python
+pillow
+pandas
+numpy
+matplotlib
+seaborn
+networkx
+plotly
+streamlit
+pyyaml

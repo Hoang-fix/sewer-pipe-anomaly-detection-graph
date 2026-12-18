@@ -1,0 +1,10 @@
+============================================================
+KẾT QUẢ ĐÁNH GIÁ TRÊN TẬP TEST - RF-DETR (RFDETRNano)
+============================================================
+Model path : D:\NL Ngành Khoa Học Máy Tính\Sewer_ML\runs\rfdetr\RF-DETR\checkpoint_best_total.pth
+Dataset    : D:\NL Ngành Khoa Học Máy Tính\Sewer_ML\coco_nang_cap\test
+Precision  : 36.76%
+Recall     : 51.38%
+mAP@50     : 42.68%
+mAP@50-95  : 18.56%
+Inference  : 51.68 ms/ảnh

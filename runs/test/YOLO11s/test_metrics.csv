@@ -1,0 +1,2 @@
+﻿Model,Precision (%),Recall (%),mAP@50 (%),mAP@50-95 (%),Inference (ms/ảnh)
+YOLO11s,42.06,37.92,34.74,14.35,22.39

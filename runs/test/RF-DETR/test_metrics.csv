@@ -1,0 +1,2 @@
+﻿Mô hình,Precision (%),Recall (%),mAP@50 (%),mAP@50-95 (%),Inference (ms/ảnh)
+RF-DETR,36.76,51.38,42.68,18.56,51.68

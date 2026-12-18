@@ -1,0 +1,43 @@
+Môi trường ảo & bộ nhớ đệm Python
+
+.venv-1/
+pycache/
+*.pyc
+*.pyo
+.agents/
+.claude/
+.vscode/
+
+Tệp rác tải dở dang
+
+*.tmp
+
+Dữ liệu ảnh & CSV gốc Sewer-ML dung lượng lớn (giữ trên máy, không đẩy lên Git)
+
+train00/
+train03/
+train09/
+train12/
+train13/
+SewerML_*.csv
+FILELIST.txt
+coco/
+coco_nang_cap/
+yolov8/
+yolov8_nang_cap/
+!yolov8_nang_cap/data.yaml
+Ảnh Test/
+
+Tệp trọng số mô hình nặng >100MB (upload riêng lên GitHub Releases)
+
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+Các thư mục chạy thử nghiệm cũ & ảnh dự đoán hàng loạt
+
+runs/detect/val/
+runs/detect/val-2/
+runs/detect/YOLOv8s/
+ket_qua_suy_dien_dong_xuat_hien/anh_du_doan/

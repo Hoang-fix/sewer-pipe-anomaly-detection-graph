@@ -1,0 +1,11 @@
+============================================================
+KẾT QUẢ ĐÁNH GIÁ TRÊN TẬP TEST - RT-DETR
+============================================================
+Model path : D:\NL Ngành Khoa Học Máy Tính\Sewer_ML\runs\detect\RT-DETR\weights\best.pt
+Dataset    : D:\NL Ngành Khoa Học Máy Tính\Sewer_ML\yolov8_nang_cap\data.yaml
+Image size : 512
+Precision  : 34.57%
+Recall     : 41.08%
+mAP@50     : 29.24%
+mAP@50-95  : 12.31%
+Inference  : 61.61 ms/ảnh

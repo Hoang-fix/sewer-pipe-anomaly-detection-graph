@@ -1,0 +1,2 @@
+﻿Model,Precision (%),Recall (%),mAP@50 (%),mAP@50-95 (%),Inference (ms/ảnh)
+RT-DETR,34.57,41.08,29.24,12.31,61.61
